@@ -22,7 +22,8 @@ class PortraitDetectionTests(unittest.TestCase):
             portrait = render.is_portrait_source(Path("source.mp4"))
         cmd = run.call_args.args[0]
         show_entries = cmd[cmd.index("-show_entries") + 1]
-        self.assertIn("stream_side_data=rotation", show_entries)
+        self.assertIn("stream_side_data_list", show_entries)
+        self.assertNotIn("stream_side_data=", show_entries)
         self.assertNotIn("stream_tags=rotate", show_entries)
         return portrait
 

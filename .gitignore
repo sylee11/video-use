@@ -58,3 +58,16 @@ master.srt
 takes_packed.md
 edl.json
 project.md
+
+# Local Manim / Micromamba environments & tools
+.manim-env/
+.venv-manim/
+.tools/
+
+# Source videos, rendered outputs & temporary ffmpeg concat lists
+input/
+output/
+concat*.txt
+*.mp4
+*.wav
+*.mp3

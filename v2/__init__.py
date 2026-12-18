@@ -1,0 +1,11 @@
+"""Stickman Badminton Version 2.0 — Modular Animation Engine."""
+
+BG_COLOR = "#F8F9FA"
+COURT_FILL = "#EDF2F7"
+COURT_LINE = "#CBD5E1"
+NET_COLOR = "#64748B"
+INK_BLACK = "#111111"
+ACCENT_RED = "#E63946"
+ACCENT_GOLD = "#F59E0B"
+SUBTLE_GRAY = "#94A3B8"
+MONO_FONT = "DejaVu Sans Mono"
